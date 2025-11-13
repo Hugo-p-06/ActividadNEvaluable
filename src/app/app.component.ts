@@ -1,12 +1,13 @@
 import { Component } from '@angular/core';
+import { PresentacionComponent } from './presentacion/presentacion.component';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [],
+  imports: [PresentacionComponent],
   templateUrl: './app.component.html',
-  styleUrl: './app.component.css'
+  styleUrls: ['./app.component.css']
 })
 export class AppComponent {
-  title = 'miproyecto-clase';
+  title = 'mi-proyecto'; // Puedes dejarlo, no se ve
 }
